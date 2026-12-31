@@ -61,6 +61,7 @@ Awesome list about [elrond](https://elrond.com/) project.
 - [Elrond QR code generator](https://qrcodegen.eu/?text=erd17l3wrtqjf8jvjalulfmprqyutkryw892mnc97gnfyd4pyklc0uzqx5rrp7) — QR Code image generator with your Elrond address
 - [fluxtracker](https://fluxtracker.fr/) — Tell when you should restake your eGLD token
 - [r3d4](https://r3d4.fr/elrond/testnet/index.php) — r3d4 is an utility to deliver faucets xEgld for the Testnet and Devnet
+- [Watchkeeper](https://watchkeeperapp.io) — Free, read-only wallet monitoring for checking Guardian 2FA and receiving wallet alerts
 
 ## ¤ Wallets
 
